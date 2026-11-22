@@ -11,6 +11,7 @@ Guided development workflows that plan and ship one story at a time, enforce the
 - **[techtrip-secondbrain](https://github.com/TechTripAi/techtrip-secondbrain)** — one-command LLM Wiki second brain on a fresh Mac
 - **[claude-obsidian](https://github.com/TechTripAi/claude-obsidian)** — maintained fork of the self-organizing AI second brain for Obsidian + Claude Code
 - **[techtrip-education](https://github.com/TechTripAi/techtrip-education)** — a study partner for certifications, training and any topic; plans first, then teaches and quizzes, and keeps its place in every subject (under test, RC1)
+- **[techtrip-photography](https://github.com/TechTripAi/techtrip-photography)** — non-destructive image tools for photographers, starting with lossless HEIC to TIFF: tick the files you want, watch a progress window, and every output is verified against its original (first release, macOS)
 - **[TechTrip-AI-plugins](https://github.com/TechTripAi/TechTrip-AI-plugins)** — the TechTrip AI Claude Code plugin marketplace; add once, install what you need
 - **[techtrip-claude-plugins](https://github.com/TechTripAi/techtrip-claude-plugins)** — Claude Code-specific plugins
 
